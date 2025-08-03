@@ -4,7 +4,7 @@ function DashboardCard07() {
   return (
     <div className="col-span-full xl:col-span-8 bg-white dark:bg-gray-800 shadow-xs rounded-xl">
       <header className="px-5 py-4 border-b border-gray-100 dark:border-gray-700/60">
-        <h2 className="font-semibold text-gray-800 dark:text-gray-100">Top Channels</h2>
+        <h2 className="font-semibold text-gray-800 dark:text-gray-100">Top Banking Channels</h2>
       </header>
       <div className="p-3">
         {/* Table */}
@@ -14,19 +14,19 @@ function DashboardCard07() {
             <thead className="text-xs uppercase text-gray-400 dark:text-gray-500 bg-gray-50 dark:bg-gray-700/50 rounded-xs">
               <tr>
                 <th className="p-2">
-                  <div className="font-semibold text-left">Source</div>
+                  <div className="font-semibold text-left">Channel</div>
                 </th>
                 <th className="p-2">
-                  <div className="font-semibold text-center">Visitors</div>
+                  <div className="font-semibold text-center">Transactions</div>
                 </th>
                 <th className="p-2">
-                  <div className="font-semibold text-center">Revenues</div>
+                  <div className="font-semibold text-center">Amount</div>
                 </th>
                 <th className="p-2">
-                  <div className="font-semibold text-center">Sales</div>
+                  <div className="font-semibold text-center">Success</div>
                 </th>
                 <th className="p-2">
-                  <div className="font-semibold text-center">Conversion</div>
+                  <div className="font-semibold text-center">Success Rate</div>
                 </th>
               </tr>
             </thead>
@@ -43,20 +43,20 @@ function DashboardCard07() {
                         fill="#FFF"
                       />
                     </svg>
-                    <div className="text-gray-800 dark:text-gray-100">Github.com</div>
+                    <div className="text-gray-800 dark:text-gray-100">UPI</div>
                   </div>
                 </td>
                 <td className="p-2">
                   <div className="text-center">2.4K</div>
                 </td>
                 <td className="p-2">
-                  <div className="text-center text-green-500">$3,877</div>
+                  <div className="text-center text-green-500">₹3,87,700</div>
                 </td>
                 <td className="p-2">
-                  <div className="text-center">267</div>
+                  <div className="text-center">2,267</div>
                 </td>
                 <td className="p-2">
-                  <div className="text-center text-sky-500">4.7%</div>
+                  <div className="text-center text-sky-500">94.7%</div>
                 </td>
               </tr>
               {/* Row */}
@@ -71,20 +71,20 @@ function DashboardCard07() {
                         fillRule="nonzero"
                       />
                     </svg>
-                    <div className="text-gray-800 dark:text-gray-100">Facebook</div>
+                    <div className="text-gray-800 dark:text-gray-100">NEFT</div>
                   </div>
                 </td>
                 <td className="p-2">
                   <div className="text-center">2.2K</div>
                 </td>
                 <td className="p-2">
-                  <div className="text-center text-green-500">$3,426</div>
+                  <div className="text-center text-green-500">₹34,26,000</div>
                 </td>
                 <td className="p-2">
-                  <div className="text-center">249</div>
+                  <div className="text-center">2,149</div>
                 </td>
                 <td className="p-2">
-                  <div className="text-center text-sky-500">4.4%</div>
+                  <div className="text-center text-sky-500">97.4%</div>
                 </td>
               </tr>
               {/* Row */}
@@ -99,20 +99,20 @@ function DashboardCard07() {
                         fillRule="nonzero"
                       />
                     </svg>
-                    <div className="text-gray-800 dark:text-gray-100">Google (organic)</div>
+                    <div className="text-gray-800 dark:text-gray-100">IMPS</div>
                   </div>
                 </td>
                 <td className="p-2">
                   <div className="text-center">2.0K</div>
                 </td>
                 <td className="p-2">
-                  <div className="text-center text-green-500">$2,444</div>
+                  <div className="text-center text-green-500">₹24,44,000</div>
                 </td>
                 <td className="p-2">
-                  <div className="text-center">224</div>
+                  <div className="text-center">1,924</div>
                 </td>
                 <td className="p-2">
-                  <div className="text-center text-sky-500">4.2%</div>
+                  <div className="text-center text-sky-500">96.2%</div>
                 </td>
               </tr>
               {/* Row */}
@@ -127,20 +127,20 @@ function DashboardCard07() {
                         fillRule="nonzero"
                       />
                     </svg>
-                    <div className="text-gray-800 dark:text-gray-100">Vimeo.com</div>
+                    <div className="text-gray-800 dark:text-gray-100">RTGS</div>
                   </div>
                 </td>
                 <td className="p-2">
                   <div className="text-center">1.9K</div>
                 </td>
                 <td className="p-2">
-                  <div className="text-center text-green-500">$2,236</div>
+                  <div className="text-center text-green-500">₹2,23,60,000</div>
                 </td>
                 <td className="p-2">
-                  <div className="text-center">220</div>
+                  <div className="text-center">1,820</div>
                 </td>
                 <td className="p-2">
-                  <div className="text-center text-sky-500">4.2%</div>
+                  <div className="text-center text-sky-500">95.8%</div>
                 </td>
               </tr>
               {/* Row */}
@@ -154,20 +154,20 @@ function DashboardCard07() {
                         fill="#E6ECF4"
                       />
                     </svg>
-                    <div className="text-gray-800 dark:text-gray-100">Indiehackers.com</div>
+                    <div className="text-gray-800 dark:text-gray-100">Net Banking</div>
                   </div>
                 </td>
                 <td className="p-2">
                   <div className="text-center">1.7K</div>
                 </td>
                 <td className="p-2">
-                  <div className="text-center text-green-500">$2,034</div>
+                  <div className="text-center text-green-500">₹20,34,000</div>
                 </td>
                 <td className="p-2">
-                  <div className="text-center">204</div>
+                  <div className="text-center">1,604</div>
                 </td>
                 <td className="p-2">
-                  <div className="text-center text-sky-500">3.9%</div>
+                  <div className="text-center text-sky-500">94.4%</div>
                 </td>
               </tr>
             </tbody>

@@ -18,14 +18,14 @@ function DashboardCard05() {
   const [increment, setIncrement] = useState(0);
   const [range, setRange] = useState(35);
   
-  // Dummy data to be looped
+  // Dummy data to be looped (INR values in thousands)
   const data = [
-    57.81, 57.75, 55.48, 54.28, 53.14, 52.25, 51.04, 52.49, 55.49, 56.87,
-    53.73, 56.42, 58.06, 55.62, 58.16, 55.22, 58.67, 60.18, 61.31, 63.25,
-    65.91, 64.44, 65.97, 62.27, 60.96, 59.34, 55.07, 59.85, 53.79, 51.92,
-    50.95, 49.65, 48.09, 49.81, 47.85, 49.52, 50.21, 52.22, 54.42, 53.42,
-    50.91, 58.52, 53.37, 57.58, 59.09, 59.36, 58.71, 59.42, 55.93, 57.71,
-    50.62, 56.28, 57.37, 53.08, 55.94, 55.82, 53.94, 52.65, 50.25,
+    4335, 4325, 4150, 4070, 3985, 3920, 3825, 3935, 4160, 4265,
+    4030, 4230, 4355, 4170, 4360, 4140, 4400, 4515, 4600, 4745,
+    4945, 4830, 4950, 4670, 4570, 4450, 4130, 4490, 4035, 3895,
+    3820, 3725, 3605, 3735, 3590, 3715, 3765, 3915, 4080, 4005,
+    3820, 4390, 4000, 4320, 4430, 4450, 4405, 4455, 4195, 4330,
+    3795, 4220, 4305, 3980, 4195, 4185, 4045, 3950, 3770,
   ];
 
   const [slicedData, setSlicedData] = useState(data.slice(0, range));
@@ -96,7 +96,7 @@ function DashboardCard05() {
   return (
     <div className="flex flex-col col-span-full sm:col-span-6 bg-white dark:bg-gray-800 shadow-xs rounded-xl">
       <header className="px-5 py-4 border-b border-gray-100 dark:border-gray-700/60 flex items-center">
-        <h2 className="font-semibold text-gray-800 dark:text-gray-100">Real Time Value</h2>
+        <h2 className="font-semibold text-gray-800 dark:text-gray-100">Live Balance</h2>
         <Tooltip className="ml-2">
           <div className="text-xs text-center whitespace-nowrap">Built with <a className="underline" href="https://www.chartjs.org/" target="_blank" rel="noreferrer">Chart.js</a></div>
         </Tooltip>

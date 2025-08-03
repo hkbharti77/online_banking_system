@@ -22,9 +22,9 @@ function DashboardCard13() {
               </div>
               <div className="grow flex items-center border-b border-gray-100 dark:border-gray-700/60 text-sm py-2">
                 <div className="grow flex justify-between">
-                  <div className="self-center"><a className="font-medium text-gray-800 hover:text-gray-900 dark:text-gray-100 dark:hover:text-white" href="#0">Qonto</a> billing</div>
+                  <div className="self-center"><a className="font-medium text-gray-800 hover:text-gray-900 dark:text-gray-100 dark:hover:text-white" href="#0">Netflix</a> subscription</div>
                   <div className="shrink-0 self-start ml-2">
-                    <span className="font-medium text-gray-800 dark:text-gray-100">-$49.88</span>
+                    <span className="font-medium text-gray-800 dark:text-gray-100">-₹1,500</span>
                   </div>
                 </div>
               </div>
@@ -38,9 +38,9 @@ function DashboardCard13() {
               </div>
               <div className="grow flex items-center border-b border-gray-100 dark:border-gray-700/60 text-sm py-2">
                 <div className="grow flex justify-between">
-                  <div className="self-center"><a className="font-medium text-gray-800 hover:text-gray-900 dark:text-gray-100 dark:hover:text-white" href="#0">Cruip.com</a> Market Ltd 70 Wilson St London</div>
+                  <div className="self-center"><a className="font-medium text-gray-800 hover:text-gray-900 dark:text-gray-100 dark:hover:text-white" href="#0">TCS Ltd</a> salary credit</div>
                   <div className="shrink-0 self-start ml-2">
-                    <span className="font-medium text-green-600">+249.88</span>
+                    <span className="font-medium text-green-600">+₹75,000</span>
                   </div>
                 </div>
               </div>
@@ -54,9 +54,9 @@ function DashboardCard13() {
               </div>
               <div className="grow flex items-center border-b border-gray-100 dark:border-gray-700/60 text-sm py-2">
                 <div className="grow flex justify-between">
-                  <div className="self-center"><a className="font-medium text-gray-800 hover:text-gray-900 dark:text-gray-100 dark:hover:text-white" href="#0">Notion Labs Inc</a></div>
+                  <div className="self-center"><a className="font-medium text-gray-800 hover:text-gray-900 dark:text-gray-100 dark:hover:text-white" href="#0">Fixed Deposit</a> interest</div>
                   <div className="shrink-0 self-start ml-2">
-                    <span className="font-medium text-green-600">+99.99</span>
+                    <span className="font-medium text-green-600">+₹9,999</span>
                   </div>
                 </div>
               </div>
@@ -70,9 +70,9 @@ function DashboardCard13() {
               </div>
               <div className="grow flex items-center border-b border-gray-100 dark:border-gray-700/60 text-sm py-2">
                 <div className="grow flex justify-between">
-                  <div className="self-center"><a className="font-medium text-gray-800 hover:text-gray-900 dark:text-gray-100 dark:hover:text-white" href="#0">Market Cap Ltd</a></div>
+                  <div className="self-center"><a className="font-medium text-gray-800 hover:text-gray-900 dark:text-gray-100 dark:hover:text-white" href="#0">Amazon</a> refund</div>
                   <div className="shrink-0 self-start ml-2">
-                    <span className="font-medium text-green-600">+1,200.88</span>
+                    <span className="font-medium text-green-600">+₹5,000</span>
                   </div>
                 </div>
               </div>
@@ -88,7 +88,7 @@ function DashboardCard13() {
                 <div className="grow flex justify-between">
                   <div className="self-center"><a className="font-medium text-gray-800 hover:text-gray-900 dark:text-gray-100 dark:hover:text-white" href="#0">App.com</a> Market Ltd 70 Wilson St London</div>
                   <div className="shrink-0 self-start ml-2">
-                    <span className="font-medium text-gray-800 dark:text-gray-100 line-through">+$99.99</span>
+                    <span className="font-medium text-gray-800 dark:text-gray-100 line-through">+₹7,499</span>
                   </div>
                 </div>
               </div>
@@ -104,7 +104,7 @@ function DashboardCard13() {
                 <div className="grow flex justify-between">
                   <div className="self-center"><a className="font-medium text-gray-800 hover:text-gray-900 dark:text-gray-100 dark:hover:text-white" href="#0">App.com</a> Market Ltd 70 Wilson St London</div>
                   <div className="shrink-0 self-start ml-2">
-                    <span className="font-medium text-gray-800 dark:text-gray-100">-$49.88</span>
+                    <span className="font-medium text-gray-800 dark:text-gray-100">-₹3,749</span>
                   </div>
                 </div>
               </div>

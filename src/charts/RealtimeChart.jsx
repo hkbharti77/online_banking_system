@@ -41,8 +41,8 @@ function RealtimeChart({
             border: {
               display: false,
             },
-            suggestedMin: 30,
-            suggestedMax: 80,
+            suggestedMin: 3500,
+            suggestedMax: 5000,
             ticks: {
               maxTicksLimit: 5,
               callback: (value) => formatValue(value),
@@ -149,7 +149,7 @@ function RealtimeChart({
     <React.Fragment>
       <div className="px-5 py-3">
         <div className="flex items-start">
-          <div className="text-3xl font-bold text-gray-800 dark:text-gray-100 mr-2 tabular-nums">$<span ref={chartValue}>57.81</span></div>
+          <div className="text-3xl font-bold text-gray-800 dark:text-gray-100 mr-2 tabular-nums">₹<span ref={chartValue}>4,335</span></div>
           <div ref={chartDeviation} className="text-sm font-medium px-1.5 rounded-full"></div>
         </div>
       </div>

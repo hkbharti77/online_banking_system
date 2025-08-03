@@ -12,49 +12,49 @@ function DashboardCard10() {
     {
       id: '0',
       image: Image01,
-      name: 'Alex Shatov',
-      email: 'alexshatov@gmail.com',
-      location: '🇺🇸',
-      spent: '$2,890.66',
+      name: 'Rajesh Kumar',
+      email: 'rajesh.kumar@gmail.com',
+      location: '🇮🇳',
+      spent: '₹2,89,066',
     },
     {
       id: '1',
       image: Image02,
-      name: 'Philip Harbach',
-      email: 'philip.h@gmail.com',
-      location: '🇩🇪',
-      spent: '$2,767.04',
+      name: 'Priya Sharma',
+      email: 'priya.sharma@gmail.com',
+      location: '🇮🇳',
+      spent: '₹2,76,704',
     },
     {
       id: '2',
       image: Image03,
-      name: 'Mirko Fisuk',
-      email: 'mirkofisuk@gmail.com',
-      location: '🇫🇷',
-      spent: '$2,996.00',
+      name: 'Amit Patel',
+      email: 'amit.patel@gmail.com',
+      location: '🇮🇳',
+      spent: '₹2,99,600',
     },
     {
       id: '3',
       image: Image04,
-      name: 'Olga Semklo',
-      email: 'olga.s@cool.design',
-      location: '🇮🇹',
-      spent: '$1,220.66',
+      name: 'Neha Singh',
+      email: 'neha.singh@gmail.com',
+      location: '🇮🇳',
+      spent: '₹1,22,066',
     },
     {
       id: '4',
       image: Image05,
-      name: 'Burak Long',
-      email: 'longburak@gmail.com',
-      location: '🇬🇧',
-      spent: '$1,890.66',
+      name: 'Vikram Malhotra',
+      email: 'vikram.malhotra@gmail.com',
+      location: '🇮🇳',
+      spent: '₹1,89,066',
     },
   ];
 
   return (
     <div className="col-span-full xl:col-span-6 bg-white dark:bg-gray-800 shadow-xs rounded-xl">
       <header className="px-5 py-4 border-b border-gray-100 dark:border-gray-700/60">
-        <h2 className="font-semibold text-gray-800 dark:text-gray-100">Customers</h2>
+        <h2 className="font-semibold text-gray-800 dark:text-gray-100">Top Customers</h2>
       </header>      
       <div className="p-3">
 
@@ -71,10 +71,10 @@ function DashboardCard10() {
                   <div className="font-semibold text-left">Email</div>
                 </th>
                 <th className="p-2 whitespace-nowrap">
-                  <div className="font-semibold text-left">Spent</div>
+                  <div className="font-semibold text-left">Balance</div>
                 </th>
                 <th className="p-2 whitespace-nowrap">
-                  <div className="font-semibold text-center">Country</div>
+                  <div className="font-semibold text-center">State</div>
                 </th>
               </tr>
             </thead>

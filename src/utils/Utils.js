@@ -1,11 +1,11 @@
-export const formatValue = (value) => Intl.NumberFormat('en-US', {
+export const formatValue = (value) => Intl.NumberFormat('en-IN', {
   style: 'currency',
-  currency: 'USD',
+  currency: 'INR',
   maximumSignificantDigits: 3,
   notation: 'compact',
 }).format(value);
 
-export const formatThousands = (value) => Intl.NumberFormat('en-US', {
+export const formatThousands = (value) => Intl.NumberFormat('en-IN', {
   maximumSignificantDigits: 3,
   notation: 'compact',
 }).format(value);
